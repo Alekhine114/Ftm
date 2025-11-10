@@ -1,0 +1,1718 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npxabnsnfns10111000111" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="125" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="unified" themeAccentColor="0x154B7F">
+  <layouts>
+    <layout name="npnxnanbsnfns10111000111" font="Gotham Narrow Bold" controllayout="npnxnanbsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="pxabnsnfns10111000111" font="Gotham Narrow Bold" controllayout="pxabnsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="npxnabnsnfns10111000111" font="Gotham Narrow Bold" controllayout="npxnabnsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="npnxnanbnsnfns10111000111" font="Gotham Narrow Bold" controllayout="npnxnanbnsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="pxabnsnfns10111000110" font="Gotham Narrow Bold" controllayout="pxabnsnfns10111000110" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="npxabnsnfns10111000111" font="Gotham Narrow Bold" controllayout="npxabnsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+    <layout name="pxnanbnsnfns10111000111" font="Gotham Narrow Bold" controllayout="pxnanbnsnfns10111000111" colorscheme="npxabnsnfns10111000111" string_table="npxabnsnfns10111000111" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="true">
+            <options>
+              <option name="title_text" value="FAHRİ TRAFİK M&amp;#220;FETTİŞLİĞİ UZAKTAN EĞİTİM&amp;#160;MOD&amp;#220;L&amp;#220;" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="false">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="outline" value="true" group="linkleft" />
+              <listitem name="resources" value="false" group="linkright" />
+              <listitem name="glossary" value="false" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="none" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="locked" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="true">
+            <options>
+              <option name="readonly" value="true" />
+              <option name="readonlyOnce" value="true" />
+            </options>
+          </option>
+          <option name="pauseplay" value="true" />
+          <option name="replay" value="true" />
+          <option name="search" value="true" />
+          <option name="closed_captions" value="false">
+            <options>
+              <option name="font" value="Gotham Narrow Bold" />
+            </options>
+          </option>
+          <option name="settings" value="false" />
+          <option name="fullScreenToggle" value="true" />
+          <option name="playbackSpeedControl" value="false" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icontext" />
+          <option name="previous" value="icontext" />
+          <option name="submit" value="icontext" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111000110">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="npxabnsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxnanbnsnfns10111000111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="false" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="npxabnsnfns10111000111">
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFF00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="focus_rect_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x002060" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="HTML">
+        <group_colors>
+          <color name="htmlpage_bg_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="preloader">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8C8C8C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFF0000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xDCDCDC" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x316300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x214400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428E00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2E5D00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C7C00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="scene_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2C2F30" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_text">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="5" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected_hover_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2C2F30" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="notes">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="5" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x272B2C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x272B2C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bottom_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8C8C8C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="60" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2C2F30" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x292929" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x457E13" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3F8500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="outer_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="5" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_in_tab">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xEAEAEA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6AA242" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x275000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4B8A16" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="80" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="80" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x479901" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x366F00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="generic_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x373737" alpha="77" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="right_shadow">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x000000" alpha="1" stop="89" />
+                <color rgb="0x000000" alpha="6" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x254B00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAFDD82" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2BC400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x272B2C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="brandhighlight">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x154B7F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="brandhighlight_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x154B7F" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x272B2C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x272B2C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="overlay_message">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="85" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="5" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="control_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="settings">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="35" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x919191" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_thumb_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x585858" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_on">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x154B7F" alpha="30" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_label">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x464646" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="settings_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428C01" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="volume_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="npxabnsnfns10111000111">
+      <string id="three_image_progress_audio">ilerle</string>
+      <string id="three_image_audio">ses</string>
+      <string id="three_image_camera_down">kamera aşağı hareket etti</string>
+      <string id="three_image_camera_left">kamera sola hareket etti</string>
+      <string id="three_image_camera_right">kamera sağa hareket etti</string>
+      <string id="three_image_camera_up">kamera yukarı hareket etti</string>
+      <string id="three_image_interaction_free">serbest keşif modu</string>
+      <string id="three_image_interaction_guided">rehberli tur modu</string>
+      <string id="three_image_hotspot">etkin nokta</string>
+      <string id="three_image_instructions">360 derecelik görüntüde gezinmek için w, a, s ve d tuşlarını kullanın. Etkileşimli işaretçilere ve etkin noktalara gitmek için Sekme tuşuna basın.</string>
+      <string id="three_image_interaction">360 derece görüntü etkileşimi</string>
+      <string id="three_image_label">etiket</string>
+      <string id="three_image_marker">işaretçi</string>
+      <string id="three_image_items">öğeler</string>
+      <string id="three_image_interaction_next">sonraki</string>
+      <string id="three_image_pause_audio">sesi duraklat</string>
+      <string id="three_image_pause_video">videoyu duraklat</string>
+      <string id="three_image_play_audio">sesi oynat</string>
+      <string id="three_image_play_video">videoyu oynat</string>
+      <string id="three_image_interaction_prev">önceki</string>
+      <string id="three_image_visited">ziyaret edilen</string>
+      <string id="three_image_of">/</string>
+      <string id="three_image_count_of_total">%count% / %total%</string>
+      <string id="acc_three_image_step_count_of_total">adım %count% / %total%</string>
+      <string id="three_image_item">öğe</string>
+      <string id="three_image_interaction_step">adım</string>
+      <string id="three_image_tooltip">araç ipucu</string>
+      <string id="three_image_total_items">%total% içerik</string>
+      <string id="three_image_total_item">%total% içerik</string>
+      <string id="three_image_progress_video">ilerle</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video sesi</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% / %total% ziyaret edilen içerik</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% / %total% ziyaret edilen içerik</string>
+      <string id="three_image_count_of_total_visited">%count% / %total% ziyaret edilen</string>
+      <string id="accessible_text">~Acce~ššib~le ţ~eχţ</string>
+      <string id="background_audio">Arka plan sesi</string>
+      <string id="keyboardshortcuts_lower">Klavye Kısayolları</string>
+      <string id="zoom_to_fit">~Zøøӎ~ ţø ~fiţ</string>
+      <string id="modern_video_settings_close">video ayarlarını kapat</string>
+      <string id="acc_modern_video_fullscreen">tam ekran </string>
+      <string id="modern_video_playback_settings">Video Geri Oynatım Ayarları</string>
+      <string id="modern_video_captions_off">Kapalı</string>
+      <string id="modern_video_captions_on">Açık </string>
+      <string id="modern_video_captions_label">Altyazılar</string>
+      <string id="acc_modern_video_settings">video ayarları </string>
+      <string id="acc_modern_video_mute">videoyu sessize al</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="acc_modern_video_pause">videoyu duraklat</string>
+      <string id="acc_modern_video_pip">resim içinde resim</string>
+      <string id="acc_modern_video_play">videoyu oynat</string>
+      <string id="modern_video_playback_speed_title">Geri oynatım Hızı</string>
+      <string id="acc_modern_video_captions">video altyazıları</string>
+      <string id="acc_modern_video_playback_speed">geri oynatım hızı</string>
+      <string id="acc_modern_video_volume">video sesi</string>
+      <string id="acc_active">aktif</string>
+      <string id="alt_key">~Alţ</string>
+      <string id="check_include">Eklemek için işaretle</string>
+      <string id="clear">Temizle ve Menüye dön</string>
+      <string id="close">Kapat</string>
+      <string id="continue">Devam Et</string>
+      <string id="continueresponsive">Devam Et</string>
+      <string id="playback_speed_title">Geri oynatım Hızı</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="ctrl_key">~Cţřl</string>
+      <string id="enable_keyboardshortcuts">~Eñab~le ķ~eýbø~ařd ~šhøř~ţcüţ~š</string>
+      <string id="enter_key">Tamam</string>
+      <string id="exit">Çıkış</string>
+      <string id="filter">Filtre</string>
+      <string id="finish">SON</string>
+      <string id="acc_finish">sonlandırır</string>
+      <string id="definition">Tanım</string>
+      <string id="acc_definition">tanım</string>
+      <string id="glossary">Sözlük</string>
+      <string id="terms">Terimler</string>
+      <string id="progress_hour">saat</string>
+      <string id="progress_hours">saat</string>
+      <string id="action">Eylem</string>
+      <string id="keyboardshortcuts">Klavye Kısayolları</string>
+      <string id="shortcuthelp">Klavye kısayollarını listele</string>
+      <string id="mute_shortcut">~Müţe~ / U~ñӎüţ~e</string>
+      <string id="next_shortcut">~Neχţ~ Sli~de</string>
+      <string id="playpause_shortcut">~Plaý~ / P~aüše</string>
+      <string id="previous_shortcut">~Přeѵ~iøüš~ Sli~de</string>
+      <string id="replay_shortcut">~Reþl~aý S~lide</string>
+      <string id="shortcut">Kısayol</string>
+      <string id="submit_shortcut">~Sübӎ~iţ S~lide</string>
+      <string id="acctext_shortcut">~Tøgg~le a~cceš~šibl~e ţe~χţ</string>
+      <string id="background_audio_shortcut">Arka plan sesini aç/kapat</string>
+      <string id="closedcaptions_shortcut">~Tøgg~le c~løše~d ca~þţiø~ñš</string>
+      <string id="fullscreen_shortcut">Tam ekran modunu değiştir</string>
+      <string id="togglezoom">Zoom modlarını değiştir</string>
+      <string id="outline">İÇİNDEKİLER</string>
+      <string id="disabled_orientation">Lütfen cihazınızı döndürün</string>
+      <string id="progress_minute">dakika</string>
+      <string id="progress_minutes">dakika</string>
+      <string id="next">İLERİ</string>
+      <string id="acc_next">Sonraki (Ctrl+Alt+nokta)</string>
+      <string id="transcript_chk">Notlar</string>
+      <string id="transcript">Notlar</string>
+      <string id="bio">Kişisel Bilgiler</string>
+      <string id="more_info">Ek bilgi</string>
+      <string id="closed_captions">Altyazılar</string>
+      <string id="send_an_email">E-posta gönder</string>
+      <string id="prev">GERİ</string>
+      <string id="acc_previous">Önceki (Ctrl+Alt+virgül)</string>
+      <string id="question_list">Soru Listesi</string>
+      <string id="resources">Kaynaklar</string>
+      <string id="acc_resources">kaynaklar</string>
+      <string id="restart">Yeniden Başlat</string>
+      <string id="resume">Devam</string>
+      <string id="acc_locked">kilitli</string>
+      <string id="acc_search_input">ara</string>
+      <string id="sidebar_toggle">Yan Çubuğu Aç/Kapat</string>
+      <string id="acc_slide_progress">slayt ilerlemesi</string>
+      <string id="desktop_start">Kursu Başlat</string>
+      <string id="mobile_start">Kursu Başlat</string>
+      <string id="acc_visited">ziyaret edilen</string>
+      <string id="search">Ara…</string>
+      <string id="search_in">Arama alanı:</string>
+      <string id="search_results">Arama Sonuçları</string>
+      <string id="progress_second">saniye</string>
+      <string id="progress_seconds">saniye</string>
+      <string id="shift_key">~Shif~ţ</string>
+      <string id="acc_skipnavigation">Navigasyonu Atla. Slayta dönmek için Enter tuşuna bas.</string>
+      <string id="slide_text_chk">Slayt Metni</string>
+      <string id="spacebar_key">Boşluk</string>
+      <string id="streaming_video_local_playback_learn_more">Daha fazla bilgi edinin</string>
+      <string id="streaming_video_local_playback_republish">Bu videoyu izlemek için Storyline 360'taki önizleme özelliğini kullanın, yayımlanan çıktınızı bir sunucuya yükleyin, Review 360'ta yayımlayın veya statik video kalitesine geçiş yapın.</string>
+      <string id="streaming_video_local_playback_title">Akıştaki video, yerel oynatma için kullanılamıyor.</string>
+      <string id="submitall">TÜMÜNÜ GÖNDER</string>
+      <string id="acc_submitall">tümünü gönderir</string>
+      <string id="submit">GÖNDER</string>
+      <string id="acc_cc_hide">Başlıkları gizle (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Başlıkları göster (Ctrl+Alt+C)</string>
+      <string id="acc_enter_fullscreen">Tam ekrana gir (Ctrl+Alt+F)</string>
+      <string id="acc_exit_fullscreen">Tam ekrandan çık (Ctrl+Alt+F)</string>
+      <string id="acc_mute">Sesi Kapat (Ctrl+Alt+M)</string>
+      <string id="acc_next_visual">Sonraki (Ctrl+Alt+.)</string>
+      <string id="acc_pause">Duraklat (Ctrl+Alt+P)</string>
+      <string id="acc_play">Oynat (Ctrl+Alt+P)</string>
+      <string id="acc_playback_speed">Tekrar oynatma hızı</string>
+      <string id="acc_previous_visual">Önceki (Ctrl+Alt+,)</string>
+      <string id="acc_replay">Tekrar Oynat (Ctrl+Alt+R)</string>
+      <string id="search_toggle">Ara</string>
+      <string id="acc_settings">Ayarlar</string>
+      <string id="acc_submit">Gönder (Ctrl+Alt+S)</string>
+      <string id="acc_unmute">Sesi Aç (Ctrl+Alt+M)</string>
+      <string id="transcript_auto_scroll">Otomatik kaydır</string>
+      <string id="acc_window_close">Kapat</string>
+      <string id="acc_video_transcript_list">Yazı</string>
+      <string id="acc_window_move">Pencereyi taşı</string>
+      <string id="acc_modern_video_transcript">Aç</string>
+      <string id="acc_window_resize">Pencereyi yeniden boyutlandır</string>
+      <string id="video_transcript_resume_autoscroll">Otomatik kaydırmayı sürdür</string>
+      <string id="video_transcript_select_track">Parça seç</string>
+      <string id="transcript_show_timestamp">Zaman damgalarını göster</string>
+      <string id="video_transcript_title">Yazılar</string>
+      <string id="acc_window_options">Seçenekler</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Gotham Narrow Bold">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.6cYKWmoO6i9.6lEJQ2UgJep" displaytext="Kapak" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5V4GWyXk8j7" displaytext="Eğitim Hakkında" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5xGH4U1OdmZ" displaytext="Fahri Trafik Müfettişliği Eğitimine Giriş" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6jGegN3xrF1" displaytext="Karayolunun Yapısı ve İşaretlenmesi" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5ykcV0rfFfD" displaytext="Karayolunu Kullanan Araçlar" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6IDXMaZV39p" displaytext="Soru 1" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6SB0OWtXVCn" displaytext="Soru 2" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5XFUZy8z2pf" displaytext="Soru 3" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.626AflHs1u5" displaytext="Sürücülerin Araç Kullanırken Uyacakları Temel Trafik Kuralları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6RkR5AkDpip" displaytext="Karayollarında Trafiğin Akışı" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6ZC3EnW3K4r" displaytext="Trafik İşaret ve Kurallarına Uyma Zorunluluğu" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6HGxsgWjShJ" displaytext="Dönüş Kuralları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.69bz36iLmbN" displaytext="Geçme Kural ve Yasakları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5fleoFtViJD" displaytext="Şerit İzleme, Gelen Trafikle Karşılaşma, Araçlar Arasındaki Mesafe, Yavaş Sürme ve Geçiş Kolaylığı Sağlama" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6ikixzSfkqI" displaytext="Kavşaklarda Geçiş Hakkı" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5dkcQURb8Od" displaytext="İndirme ve Bindirme Kuralları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6noTbhXnVPk" displaytext="Ses, Müzik, Görüntü ve Haberleşme Cihazlarının Kullanılması" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6JuObYCdD5z" displaytext="Tedbirsiz Ve Saygısız Araç Sürme" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6l9EKUlMDHW" displaytext="Geçiş Üstünlüğüne Sahip Araçlar ve Sürme Kuralları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5xA8pmKp05Q" displaytext="Yayalara İlk Geçiş Hakkı Verilmesi" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5dTbSn2vaVe" displaytext="Sürücülerin ve Yolcuların Koruyucu Tertibat Kullanma Zorunluluğu" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6kIUZ9EPjGe" displaytext="Soru 1" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6ThsqkAJ1Tw" displaytext="Soru 2" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5ZSMS9zHUDn" displaytext="Soru 3" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6S2DXJm8QZA" displaytext="Fahri Trafik Müfettişlerinin Rolü ve Görevleri" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.616pMo3a7Or" displaytext="Fahri Trafik Müfettişliğinin Mobil Uygulama Temel Fonksiyonları" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6NrLSliMWrz" displaytext="Fahri Trafik Müfettişliğinin Mobil Uygulama Kullanımı" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5mzwNAHyKmJ" displaytext="Mobil Uygulama Kullanırken Dikkat Edilecek Hususlar" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.5x8E02BxOws" displaytext="Fahri Trafik Müfettişliği Uzaktan Eğitim Modül Sonu" expand="false" type="slide" />
+        <slidelink slideid="_player.6cYKWmoO6i9.6nZAtluMDVf" displaytext="Sonuç ve Değerlendirme" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5dlorW0MFAP.5uLd84QlCQg" displaytext="Soru 1" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.6VgQ5OJtHZ1" displaytext="Soru 2" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.69dd47tK3e2" displaytext="Soru 3" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.6VkBtasplxp" displaytext="Soru 4" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.6oncKz0Ny7o" displaytext="Soru 5" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.5iQB1Xmt3CK" displaytext="Soru 6" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.6gZ3Y9xDzbD" displaytext="Soru 7" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.5hpNXK9cJD2" displaytext="Soru 8" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.6HP6YCQ1FBA" displaytext="Soru 9" expand="false" type="slide" />
+            <slidelink slideid="_player.5dlorW0MFAP.66uTP1E2xvb" displaytext="Soru 10" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+    <search>
+      <slidetext slideid="6cYKWmoO6i9.6lEJQ2UgJep" slidebank="false" type="slide">       genel trafik kavramları </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5V4GWyXk8j7" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% giriş fahri trafik müfettişliği uzaktan eğitim modülü durum değerlendirme yetkinliğini artırmak, yetki ve sorumluluk bilincini geliştirmek, fahri trafik müfettişliği mobil uygulama becerilerini geliştirmek  fahri trafik müfettişliği uygulaması her zaman  her yerde algılanan yakalanma riski duygusu bu dersin hazırlanış amacı, fahri trafik müfettişlerinin; bu sayede görevlerini daha etkin bir biçimde yapmalarını sağlamaktır. 2918 sayılı karayolları trafik kanunu  karayolları trafik yönetmeliği  </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5xGH4U1OdmZ" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% modül 1 temel olarak bilinmesi gereken konular 2918 sayılı karayollari trafİk kanunu karayollari trafİk yönetmelİğİ     temel olarak bilinmesi gereken konular sürücülerin araç kullanırken uyacakları temel trafik kuralları karayolunun yapısı ve araç türleriyle ilgili tanımlar genel trafik tanımları genel trafik kuralları </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6jGegN3xrF1" slidebank="false" type="slide"> genel trafİk tanimlari - karayolu fİzİkİ yapisi genel trafik tanimlari - karayolu İşaretlenmesİ bölüm 1                    yapılışı fiziki yapısı  İşaretlenmesi karayolu İki yönlü karayolu bölünmüş karayolu bağlantı yolu anayol kavşak yaya yolu bisiklet yolu yaya geçidi yaya yolu bisiklet yolu yaya geçidi devamlı yol çizgisi kesikli yol çizgisi kesikli ve devamlı yol çizgisi banket   karayolu işaretlenmesi devamlı ve kesik yol çizgisini   %project.slidenumber% / %project.totalslides%  karayolunun yapisi ve İşaretlenmesİ</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5ykcV0rfFfD" slidebank="false" type="slide"> genel trafİk tanimlari - karayolunu kullanan araçlar bölüm 1                     panelvan %project.slidenumber% / %project.totalslides%  karayolunu kullanan araçlar karayollarinda kullanilan araçlar otomobil en fazla dokuz oturma yeri olan kamyonet azami yüklü ağırlığı 3.500 kilogramı geçmeyen kamyon 3.500 kilogramdan fazla yüklü ağırlığı olan otobüs  sürücüsü dahil dokuzdan fazla oturma yeri olan çekici</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6IDXMaZV39p" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  bağlantı yolu  bağlantı yolu  bağlantı yolu  bağlantı yolu  bağlantı yolu  bağlantı yolu  tamam tamam tamam anayol anayol anayol anayol anayol anayol tali yol anayol anayol anayol anayol tali yol kavşak anayol anayol anayol anayol anayol bölünmüş yol anayol anayol anayol anayol bölünmüş yol soru 1  İki veya daha fazla karayolunun kesişmesi veya birleşmesi ile oluşan ortak alana ne denir? İlerleyebilmek için soruyu doğru yanıtlamanız gerekmektedir. kendimizi sınayalım</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6SB0OWtXVCn" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et kendimizi sınayalım  şerit şerit şerit şerit şerit şerit tamam tamam tamam karayolu karayolu karayolu karayolu karayolu karayolu tali yol anayol anayol anayol anayol tali yol bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu soru 2  trafik için, kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlar olarak tanımlanan kavram nedir?</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5XFUZy8z2pf" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et kendimizi sınayalım  kamyonet kamyonet kamyonet kamyonet kamyonet kamyonet tamam tamam tamam otomobil otomobil otomobil otomobil otomobil otomobil otobüs otobüs otobüs otobüs otobüs otobüs çekici çekici çekici çekici çekici çekici minibüs minibüs minibüs minibüs minibüs minibüs soru 3  azami yüklü ağırlığı 3.500 kilogramı geçmeyen ve yük taşımak için imal edilmiş motorlu taşıta ne ad verilir?</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.626AflHs1u5" slidebank="false" type="slide">sürücülerİn araç kullanirken uyacaklari temel trafİk kurallari</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6RkR5AkDpip" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 karayollarinda trafİğİn akişi - ktk, madde 46kty, madde 94 karayollarinda trafİğİn akişi karayolları trafik kanunu, madde 46  karayolları trafik yönetmeliği, madde 94    trafik kazalarının oluşmasına doğrudan etki eden ve sürücülerin karayolunu kullanırken uyması zorunlu bazı trafik kuralları şerit değiştirme ve şerit izlemede düzenlenen kurallara uyulmaması, trafik kazalarının en büyük nedenlerini oluşturur. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6ZC3EnW3K4r" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 trafİk İşaret ve kurallarina uyma zorunluluğu - ktk, madde 47kty, madde 95 trafik işaret ve kurallarına uyma zorunluluğu karayolları trafik kanununun 47 ve karayolları trafik yönetmeliğinin 95’inci maddesi trafik güvenliği ve düzeni ile ilgili olan ve yönetmelikte gösterilen diğer kural, yasak, zorunluluk veya yükümlülüklere, uymak zorundadırlar. bu işaret ve işaretçilerinin bir arada ya da birlikte kullanıldığı alanlarda uyma önceliği; yetkili kişilerin uyarı ve işaretleri, trafik ışıkları trafik işaret levhaları </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6HGxsgWjShJ" slidebank="false" type="slide">sürücülerİn araç kullanirken uyacaklari temel trafİk kurallari  %project.slidenumber% / %project.totalslides% bölüm 1 dönüş kurallari - ktk, madde 53kty, madde 102 sağa, sola ve dönel kavşaklarda  dönüş kuralları sağa dönüşler sağa dönüş işaretini vermeye sağ şeride veya dönüşe ayrılmış şeride girmeye  dar bir kavisle dönmeye  dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girmeye, zorundadırlar. hızını azaltmaya sola dönüşler sola dönüş işareti vermeye yolun gidişe ayrılmış olan kısmının soluna yaklaşmaya hızını azaltmaya dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını vermeye dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini beklemeye gireceği yolun gidişe ayrılan kısmına girmek üzere, dönüşünü yaparken, arkadan gelen veya sola dönecek diğer taşıtları engellememek için, geniş kavisle dönüş yapmaya gireceği yolun gidiş yönünde çok şeritli olması halinde, en sağ şerit dışında, uygun bir şeride girmeye gireceği yola girdikten sonra, en kısa sürede, trafiği tehlikeye düşürmeden sağa yaklaşmaya, zorunludurlar dönel kavşaklarda dönüşler sağa ve sola dönüşlerde sürücüler dönüş işareti vermeye hızını azaltmaya orta adaya yakın şeritten kavşağa girmeye ada etrafında dönerken gereksiz şerit değiştirmemeye gireceği yola yaklaşırken sağa dönüş işareti ile birlikte sağa yaklaşarak dönel kavşaktan çıkmaya gireceği yolun gidiş yönündeki uygun bir şeridine girmeye yola girdikten sonra, en kısa sürede trafiği tehlikeye düşürmeden sağa yaklaşmaya, zorunludurlar. dönel kavşaklardaki geriye dönüşlerde sürücüler, sola dönüş halindeki kurallara uymakla birlikte, orta ada etrafında dönerken gireceği yola yaklaşıncaya kadar şeridini muhafaza etmeye de zorunludurlar. kurallara uygun olarak geçiş yapan yayalara varsa bisiklet yolundaki ve bisiklet şeridindeki bisiklet ve elektrikli skuter kullananlara sola dönüşlerde sağdan ve karşıdan gelen trafiğe ilk geçiş hakkını vermek zorundadırlar. orta adaya yakın şeritten kavşağa girmeye, ada etrafında dönerken gereksiz şerit değiştirmemeye, dönel kavşaklardaki geriye dönüşlerde sürücüler, sola dönüş halindeki kurallara uymakla birlikte, orta ada etrafında dönerken gireceği yola yaklaşıncaya kadar şeridini muhafaza etmeye de zorunludurlar. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.69bz36iLmbN" slidebank="false" type="slide"> geçme kural ve yasaklari -     karayolları trafik kanunu, madde 54 karayolları trafik yönetmeliği, madde 103 sürücülerin önlerinde giden aracı geçmeleri esnasında uyacakları kuralların yer aldığı “geçme kural ve yasakları” başlıklı kuraldır. geçmenin yasak olduğu yerleri sayacak olursak geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde, kendisini takip eden sürücülerin kendisini geçmeye başlamamış olması, önündeki sürücünün başka bir taşıt veya aracı geçme niyetini belirten uyarma işaretini vermemiş olması, geçeceği aracın hızı ile geçme esnasındaki kendi hızını da  göz önüne alarak iki yönlü trafiğin kullanıldığı taşıt yollarında karşıdan gelen trafik dahil karayolunu kullananların tümü için  tehlike veya engel olmadan geçme için kullanacağı şeridin yeteri kadar ilerisinin boş olması, zorunludur.  geçme, geçilecek aracın solundaki şeritten yapılır.  geçilecek aracın sürücüsü ses ve ışık cihazları ile uyarılarak,  geçerken kullanılan şeritte güvenli mesafe gidildikten sonra işaret verilip izlenecek şeride girmekle tamamlanır.  araçların sağından veya banketlerden yararlanmak suretiyle geçmek yasaktır.  ancak, herhangi bir araç, başka bir yola, karayoluna bitişik bir mülke girmek veya sola yanaşıp durmak için  bu niyetini sola dönüş işareti ile belirtmiş ise bunların sağındaki şeritten geçilebilir.  gidişe ayrılmış yol bölümlerinde, şerit değiştirmemek şartı ile bir şeritteki taşıtların diğer şeritteki taşıtlardan hızlı gitmesi geçme sayılmaz. görüş yetersizliği olan tepelerde ve dönemeçlerde, yaya ve okul geçitleri yaklaşımında, kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında, gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde               ktk, madde 54kty, madde 103  %project.slidenumber% / %project.totalslides%  bölüm 1</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5fleoFtViJD" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 şerİt İzleme, gelen trafİkle karşilaşma, araçlar arasindakİ mesafe, yavaş sürme ve geçİş kolayliği sağlama - ktk, madde 56kty, madde 105 karayolları trafik kanununun 56 ve  karayolları trafik yönetmeliğinin 105’inci maddesinde yer alan  şerit izleme gelen trafikle karşılaşma araçlar arasındaki mesafe yavaş sürme  geçiş kolaylığı sağlama sürücülerin; araçlarını zorunlu bir neden olmadıkça, diğer araçların ilerleyişine engel olacak şekilde veya işaretle belirtilen hız sınırının çok altında sürmeleri, güvenlik nedeni veya verilen herhangi bir talimata uyulması dışında, başkalarını rahatsız edecek veya tehlikeye sokacak şekilde gereksiz ani yavaşlamaları yasaktır. taşıt yolunun dar olduğu yerlerde aksini gösteren bir trafik işareti yoksa;  motorsuz araçları kullananlar motorlu araçlara </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6ikixzSfkqI" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 kavşaklarda geçİş hakki - ktk, madde 57kty, madde 109 kavşak kurallari karayolları trafik kanununun 57 ve  karayolları trafik yönetmeliğinin 109’uncu maddesinde yer alır. kavşağa yaklaşan sürücüler kavşaktaki şartlara uyacak şekilde  yavaşlamak,  dikkatli olmak,  geçiş hakkı olan araçların önce geçmesine imkân vermek zorundadırlar. trafik zabıtası, yetkili kişi veya trafik ışıklı işareti ile yönetilen kavşaklarda, sürücüler, kavşağı en kısa zamanda geçmek zorundadırlar.   işıklı trafik işaretleri izin verse bile trafik akımı; kendisini kavşak içinde durmaya zorlayacak veya diğer doğrultudaki trafiğin geçişine engel olacak ise, sürücülerin kavşağa girmeleri yasaktır. sürücülerin gereksiz olarak yavaşlamaları, durmaları, taşıttan inmeleri, taşıt veya araçların motorlarını durdurmaları yasaktır.</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5dkcQURb8Od" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 İndİrme ve bİndİrme kurallari - ktk, madde 58kty, madde 110 İndİrme ve bİndİrme kurallari karayolları trafik kanununun 58 ve karayolları trafik yönetmeliğinin 110’uncu maddesinde yer alır. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6noTbhXnVPk" slidebank="false" type="slide"> %project.slidenumber% / %project.totalslides% bölüm 1 ses, müzİk, görüntü ve haberleşme cİhazlarinin kullanilmasi - ktk, madde 72kty, madde 144 ses, müzİk, görüntü ve haberleşme cİhazlarinin kullanilmasi karayolları trafik kanunun 72, karayolları trafik yönetmeliğinin 144’üncü maddesinde yer alır. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6JuObYCdD5z" slidebank="false" type="slide"> tedbİrsİz ve saygisiz araç sürme -  bölüm 1     ktk, madde 73kty, madde 145 karayolları trafik kanunu, madde 73 karayolları trafik yönetmeliği, madde 145 su, çamur ve benzerlerini sıçratmak,  kişileri korkutmak/şaşırtmak,  tedbirsiz ve saygısız davranışlarda bulunarak araç sürülmesi, araçlardan bir şey atılması veya dökülmesi, cep ve araç telefonu ile benzer haberleşme cihazlarını ele alarak kullanması yasaktır.               %project.slidenumber% / %project.totalslides% sıradaki kuralımız tüm toplumu ilgilendiren ve trafikte karşılıklı saygı ve trafik adabını ilgilendiren bir kuraldır. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6l9EKUlMDHW" slidebank="false" type="slide"> geçİş üstünlüğüne sahİp araçlar ve sürme kurallari - bölüm 1 karayolları trafik kanunu, madde 71     karayolları trafik yönetmeliği, madde 141              geçiş üstünlüğüne sahip araçlar hakkında yönetmeliğin 5’inci maddesinde düzenlenmiştir. karayolları trafik kanununda yerine getirdiği görev ve sorumluluk sebebiyle bazı araçların görevli oldukları  acil müdahale gerektiren konularda kural ve yasaklara uymadan seyrine devam edebilen araçların geçiş üstünlüğü bu tür araçların ve bu tür araçları trafikte duyulur ve görünür işaretlerini alan sürücülerin uyacakları kurallar halkın can ve mal güvenliğini tehlikeye sokmamak, duyulur ve görünür geçiş üstünlüğü işaretini vermek şartıyla kullanılır.  cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar, İtfaiye araçları, orman yangınlarıyla mücadele eden araçlar, hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları, bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar, afet ve acil durum hâllerinde afet ve acil durum hizmetlerinde görevli bulunan araçlar, devletin yasama, yürütme ve yargı organlarının üst makamlarına ait araçlar, görev ve hizmet gerekleri veya güvenlik nedenleriyle geçiş üstünlüğüne sahip olduğu yönetmelikte belirlenen araçlar,  görev halinde iken geçiş üstünlüğü hakkına sahiptir.  geçiş üstünlüğüne sahip araçlar görev halinde iken bu hakka sahiptir. %project.slidenumber% / %project.totalslides% ktk, madde 71kty, madde 141 </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5xA8pmKp05Q" slidebank="false" type="slide"> yayalara İlk geçİş hakki verİlmesİ -  bölüm 1     yayalara İlk geçİş hakki verİlmesİ karayolları trafik kanunu, madde 74 karayolları trafik yönetmeliği, madde 146               %project.slidenumber% / %project.totalslides% ktk, madde 74kty, madde 146 </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5dTbSn2vaVe" slidebank="false" type="slide"> bölüm 1                   %project.slidenumber% / %project.totalslides% sürücülerİn ve yolcularin koruyucu tertİbat kullanma zorunluluğu -  ktk, madde 78kty, madde 150 karayolları trafik kanunu, madde 78 karayolları trafik yönetmeliği, madde 150 zemine veya sert cisimlere çarpmalardan korumak üzere kullanımı zorunlu kılınmıştır. </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6kIUZ9EPjGe" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  40 40 40 40 40 40 tamam tamam tamam 20 20 20 20 20 20 25 25 25 25 25 25 30 30 30 30 30 30 35 35 35 35 35 35 soru 1  sürücüler kavşaklara yaklaşırken; yerleşim yerlerinde kavşağa kaç metre kala şerit değiştiremezler? kendimizi sınayalım</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6ThsqkAJ1Tw" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  180 180 180 180 180 180 170 170 170 170 170 170 160 160 160 160 160 160 150 150 150 150 150 150 tamam tamam tamam 140 140 140 140 140 140 soru 2  sürücüler kavşaklara yaklaşırken; yerleşim yerleri dışında kavşağa kaç metre kala şerit değiştiremezler? kendimizi sınayalım</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5ZSMS9zHUDn" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  sağ şeride veya dönüşe ayrılmış şeride girme sağ şeride veya dönüşe ayrılmış şeride girme sağ şeride veya dönüşe ayrılmış şeride girme sağ şeride veya dönüşe ayrılmış şeride girme sağ şeride veya dönüşe ayrılmış şeride girme sağ şeride veya dönüşe ayrılmış şeride girme hızını azaltma hızını azaltma hızını azaltma hızını azaltma hızını azaltma hızını azaltma geniş kavisle dönme geniş kavisle dönme geniş kavisle dönme geniş kavisle dönme geniş kavisle dönme geniş kavisle dönme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme dönülen karayolunun gidiş şeridine veya gidişine ayrılmış en sağ şeridine girme tamam tamam tamam sağa dönüş işaretini verme sağa dönüş işaretini verme sağa dönüş işaretini verme sağa dönüş işaretini verme sağa dönüş işaretini verme sağa dönüş işaretini verme soru 3  karayolları trafik kanunun “dönüş kuralları” başlıklı 53’üncü maddesinin (a) bendi gereği sürücülerin sağa dönüş yaparken uyması gerekli kurallar arasında aşağıdakilerden hangisi yoktur?   kendimizi sınayalım</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6S2DXJm8QZA" slidebank="false" type="slide"> fahrİ trafİk müfettİşlerİnİn rolü ve görevlerİ bölüm 2                   %project.slidenumber% / %project.totalslides% fahri trafik müfettişliğinin kapsamı müfettişlerin trafik güvenliğindeki rolü ve görevleri fahri trafik müfettişliği görev ve çalışma yönetmeliği,  fahri trafik müfettişi olarak görevlendirileceklerde aranacak şartları,  müfettişlerin görev, yetki ve sorumlulukları ile  diğer esas ve usulleri belirlemeye yöneliktir.  fahri trafik müfettişliği görev ve çalışma yönetmeliğinin 9’uncu maddesinde müfettişlerin görev ve yetkileri şu şekilde sıralanır: fahri trafik müfettişleri, tespit ettikleri kural ve ihlallerine ilişkin tutanakları, fiziki veya elektronik ortamda düzenleyebilirler.  trafik güvenliği ile ilgili görüş ve önerileri bildirebilirler. yer ve zamanla sınırlı olmayıp, ülkenin her yerinde görevli sayılırlar. görevlerini yürütürken, adil ve tarafsız olmak zorundadırlar. araç durduramaz, sürücülerle muhatap olamaz, belge veya evrak kontrolü yapamazlar. müfettişlerin hangi trafik kural ihlalleri hakkında tutanak düzenleyebilecekleri, emniyet genel müdürlüğünce belirlenir. fahri trafik müfettişliği görev ve çalışma yönetmeliğinin 10’uncu maddesi,  görevini kötüye kullandığı tespit edilen ve yönetmelikte belirlenen esas ve usullere aykırı olarak işlem yapan müfettişlerle ilgilidir.  görevini kötüye kullandığı tespit edilen ve yönetmelikte belirlenen esas ve usullere aykırı işlem yapan müfettişler, 2918 sayılı karayolları trafik kanununun ek 6’ncı maddesi hükmü uyarınca iki aydan altı aya kadar hafif hapis cezası ile cezalandırılırlar.  ayrıca, müfettişlerin yargılanmaları tabi oldukları esaslara göre yapılır. fahri trafik müfettişliği mobil uygulama ve sonuç değerlendirme fahri trafik müfettişliğinin kapsamı müfettişlerin trafik güvenliğindeki rolü ve görevleri  fahri trafik müfettişliğinin kapsamı </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.616pMo3a7Or" slidebank="false" type="slide">   fahrİ trafİk müfettİşlİğİnİn mobİl uygulama temel fonksİyonlari bölüm 3                   %project.slidenumber% / %project.totalslides% fahri trafik müfettişliğimobil uygulama İşlemleri hızlandırmak trafik kural ihlallerinin kısa zamanda ilgili emniyet birimine ulaşmasını sağlamak yönetmeliğinin 9’uncu maddesinde müfettişlerin görev ve yetkileri şu şekilde sıralanır:    fahri trafik müfettişliğimobil uygulama kullanımı fahri trafik müfettişliği mobil uygulama </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6NrLSliMWrz" slidebank="false" type="slide">  fahrİ trafİk müfettİşlİğİnİn mobİl uygulama kullanimi bölüm 3                   %project.slidenumber% / %project.totalslides% </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5mzwNAHyKmJ" slidebank="false" type="slide"> mobİl uygulama kullanirken dİkkat edİlecek hususlar  bölüm 3                   %project.slidenumber% / %project.totalslides% dikkat edilecek hususlar    99999999999 99999999999 eskişehir   1. uygulamada yer alan tüm bilgilerin girilmesi zorunludur. 2. sicil bilgisi il kodu olmadan girilmelidir. 1. uygulamada yer alan tüm bilgilerin girilmesi zorunludur. 2. sicil bilgisi il kodu olmadan girilmelidir. 3. İhlal tarihi 7 gün öncesi olmamalıdır. 4. uygulamada sadece plaka ve açık adres bilgisi yazılarak girilirken diğer bilgiler seçilerek girilmektedir. 5. plaka yazılırken boşluk bırakılmaz, sayı sembol veya başka buna benzer ifadeler kullanılmaz. 6. motosiklet, motorlu bisiklet, römork ve yarı römork cinsi araçlar için marka ve renk tespit edilememiş ise ‘bİlİnmİyor’ alanı seçilerek devam edilir, diğer araçlarda bu alanların doldurulması zorunludur. 7. doğrulama kodu en geç 5 (beş) dk içinde girilmelidir.   fahri trafik müfettişliğinin genel hatları, görev ve sorumlulukları sürücülerin karayolunu kullanırken uyması zorunlu bazı önemli kurallar fahri trafik müfettişliği mobil uygulamasının kullanımı ve dikkat edilecek hususlar 3. İhlal tarihi 7 gün öncesi olmamalıdır. 4. uygulamada sadece plaka ve açık adres bilgisi yazılarak girilirken diğer bilgiler seçilerek girilmektedir. 5. plaka yazılırken boşluk bırakılmaz, sayı sembol veya başka buna benzer ifadeler kullanılmaz. 6. motosiklet, motorlu bisiklet, römork ve yarı römork cinsi araçlar için marka ve renk tespit edilememiş ise ‘bİlİnmİyor’ alanı seçilerek devam edilir, diğer araçlarda bu alanların doldurulması zorunludur. 7. doğrulama kodu en geç 5 (beş) dk içinde girilmelidir.  motorlu bisiklet bilinmiyor bilinmiyor</slidetext>
+      <slidetext slideid="6cYKWmoO6i9.5x8E02BxOws" slidebank="false" type="slide">                   %project.slidenumber% / %project.totalslides% kapanış fahri trafik müfettişliği uzaktan eğitim modül sonu fahri trafik müfettişliğinin genel hatlarını fahri trafik müfettişliğinin görev ve sorumluluklarını sürücülerin karayolunu kullanırken uyması zorunlu bazı önemli kuralları fahri trafik müfettişliği mobil uygulamasının kullanımı ile dikkat edilmesi gereken hususlar </slidetext>
+      <slidetext slideid="6cYKWmoO6i9.6nZAtluMDVf" slidebank="false" type="slide">                   sonuç ve değerlendirme</slidetext>
+      <slidetext slideid="5dlorW0MFAP.5uLd84QlCQg" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  şerit şerit şerit şerit şerit şerit bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu tali yol tali yol tali yol tali yol tali yol tali yol bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu sonraki sonraki sonraki önceki önceki önceki %scene.slidenumber%/10  taşıt yolunun her iki yöndeki taşıt trafiği için kullanıldığı karayoluna ne ad verilir? sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.6VgQ5OJtHZ1" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  şerit şerit şerit şerit şerit şerit bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu bağlantı yolu tali yol tali yol tali yol tali yol tali yol tali yol bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu bölünmüş karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu İki yönlü karayolu %scene.slidenumber%/10  bir yöndeki trafiğe ait taşıt yolunun bir ayırıcı ile belirli şekilde diğer taşıt yolundan ayrılması ile meydana gelen karayoluna ne ad verilir? sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.69dd47tK3e2" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  kamyonet kamyonet kamyonet kamyonet kamyonet kamyonet otomobil otomobil otomobil otomobil otomobil otomobil otobüs otobüs otobüs otobüs otobüs otobüs çekici çekici çekici çekici çekici çekici minibüs minibüs minibüs minibüs minibüs minibüs %scene.slidenumber%/10  azami yüklü ağırlığı 3.500 kilogramı geçmeyen ve yük taşımak için imal edilmiş motorlu taşıta ne ad verilir? sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.6VkBtasplxp" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  kamyonet kamyonet kamyonet kamyonet kamyonet kamyonet çekici çekici çekici çekici çekici çekici kamyon kamyon kamyon kamyon kamyon kamyon otobüs otobüs otobüs otobüs otobüs otobüs İş makinesi İş makinesi İş makinesi İş makinesi İş makinesi İş makinesi %scene.slidenumber%/10  römork ve yarı römorkları çekmek için imal edilmiş olan ve yük taşımayan motorlu araca ne denir? sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.6oncKz0Ny7o" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme dönüş sırasında, karşıdan gelen ve emniyetle durdurulamayacak kadar kavşağa yaklaşmış olan taşıtların geçmesini bekleme sola dönüş işareti verme sola dönüş işareti verme sola dönüş işareti verme sola dönüş işareti verme sola dönüş işareti verme sola dönüş işareti verme hızını arttırma hızını arttırma hızını arttırma hızını arttırma hızını arttırma hızını arttırma yolun gidişe ayrılmış olan kısmının soluna yaklaşma yolun gidişe ayrılmış olan kısmının soluna yaklaşma yolun gidişe ayrılmış olan kısmının soluna yaklaşma yolun gidişe ayrılmış olan kısmının soluna yaklaşma yolun gidişe ayrılmış olan kısmının soluna yaklaşma yolun gidişe ayrılmış olan kısmının soluna yaklaşma dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme dönüşe başlamadan, sağdan gelen taşıtlara ilk geçiş hakkını verme %scene.slidenumber%/10  karayolları trafik kanunun “dönüş kuralları” başlıklı 53’üncü maddesinin (b) bendi gereği sürücülerin sola dönüş yaparken uyması gerekli kurallar arasında aşağıdakilerden hangisi yoktur?   sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.5iQB1Xmt3CK" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  yaya ve okul geçitlerinin bulunmadığı yerlerde yaya ve okul geçitlerinin bulunmadığı yerlerde yaya ve okul geçitlerinin bulunmadığı yerlerde yaya ve okul geçitlerinin bulunmadığı yerlerde yaya ve okul geçitlerinin bulunmadığı yerlerde yaya ve okul geçitlerinin bulunmadığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde geçmenin herhangi bir trafik işaretiyle yasaklandığı yerlerde görüş yetersizliği olan tepelerde ve dönemeçlerde görüş yetersizliği olan tepelerde ve dönemeçlerde görüş yetersizliği olan tepelerde ve dönemeçlerde görüş yetersizliği olan tepelerde ve dönemeçlerde görüş yetersizliği olan tepelerde ve dönemeçlerde görüş yetersizliği olan tepelerde ve dönemeçlerde kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında kavşaklarda, demiryolu geçitlerinde ve bunların yaklaşımında gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde gidiş ve geliş için birer şeridi bulunan iki yönlü trafiğin kullanıldığı köprü ve tünellerde %scene.slidenumber%/10  karayolları trafik kanunu’nun “geçme kural ve yasakları” başlıklı 54’üncü maddesinin (b) bendi gereği sürücülerin önündeki aracı geçmesinin yasak olduğu yerler arasında aşağıdakilerden hangisi yoktur?   sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.6gZ3Y9xDzbD" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon arazi taşıtı, otomobil, minibüs, kamyonet, otobüs, kamyon otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı otomobil, minibüs, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı minibüs, otomobil, kamyonet, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı kamyonet, otomobil, minibüs, otobüs, kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı otobüs, otomobil, minibüs, kamyonet, , kamyon, arazi taşıtı %scene.slidenumber%/10  karayolları trafik kanunu’nun “şerit izleme, gelen trafikle karşılaşma, araçlar arasındaki mesafe, yavaş sürme ve geçiş kolaylığı sağlama” başlıklı 56’ncı maddesinin (e) bendi gereği sürücülerin taşıt yolunun dar olduğu yerlerde aksini gösteren bir trafik işareti yoksa karşılaşmalarda geçiş önceliği sıralaması aşağıda hangi şıkta doğru verilmiştir?  sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.5hpNXK9cJD2" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara bütün sürücüler geçiş üstünlüğüne sahip olan araçlara ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  ana yoldan gelen sürücülerin tali yoldan çıkan sürücülere  bütün sürücüler doğru geçmekte olan tramvaylara bütün sürücüler doğru geçmekte olan tramvaylara bütün sürücüler doğru geçmekte olan tramvaylara bütün sürücüler doğru geçmekte olan tramvaylara bütün sürücüler doğru geçmekte olan tramvaylara bütün sürücüler doğru geçmekte olan tramvaylara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara doğru geçen tramvay hattı bulunan karayoluna çıkan sürücüler bu yoldan gelen araçlara %scene.slidenumber%/10  karayolları trafik kanunu’nun “kavşaklarda geçiş hakkı” başlıklı 57’nci maddesinin (b) bendi gereği trafik zabıtası veya trafik işaret levhası veya ışıklı trafik işaret cihazları bulunmayan kavşaklarda geçiş önceliği verme konusunda aşağıdakilerden hangisi yanlıştır?  sonraki sonraki sonraki önceki önceki önceki sonuç ve değerlendirme sınavı tamamla sınavı tamamla sınavı tamamla</slidetext>
+      <slidetext slideid="5dlorW0MFAP.6HP6YCQ1FBA" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  hepsi  hepsi  hepsi  hepsi  hepsi  hepsi  cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar cankurtaran araçları, yaralı veya acil hasta taşıyan araçlar İtfaiye araçları İtfaiye araçları İtfaiye araçları İtfaiye araçları İtfaiye araçları İtfaiye araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları hükümlü veya sanığı takip eden veya emniyet ve asayişi korumak için acele olay yerine giden zabıta araçları bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar bir trafik suçu işleyerek kaçan aracı takip eden veya trafik güvenliğini koruma veya trafik kazasına el koyma amacıyla olay veya kaza yerine gitmekte olan görevlilere ait araçlar %scene.slidenumber%/10  karayolları trafik kanunu’nun “geçiş üstünlüğüne sahip araçlar ve sürme kuralları” başlıklı 71’nci maddesinde geçiş üstünlüğüne sahip araçlar aşağıdakilerden hangisi/hangileridir?  sonraki sonraki sonraki sınavı tamamla sınavı tamamla sınavı tamamla önceki önceki önceki sonuç ve değerlendirme</slidetext>
+      <slidetext slideid="5dlorW0MFAP.66uTP1E2xvb" slidebank="false" type="slide"> yanlış! yanlış! lütfen yeniden deneyin. yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yeniden dene yanlış! yanlış! lütfen yeniden deneyin. devam et devam et devam et devam et devam et devam et doğru tebrikler!  yanıtınız doğru. devam et devam et devam et devam et devam et devam et  sağ şerit sağ şerit sağ şerit sağ şerit sağ şerit sağ şerit kavşak giriş ve çıkışları kavşak giriş ve çıkışları kavşak giriş ve çıkışları kavşak giriş ve çıkışları kavşak giriş ve çıkışları kavşak giriş ve çıkışları yaya geçitleri yaya geçitleri yaya geçitleri yaya geçitleri yaya geçitleri yaya geçitleri okul geçitleri okul geçitleri okul geçitleri okul geçitleri okul geçitleri okul geçitleri yaya kaldırımı yaya kaldırımı yaya kaldırımı yaya kaldırımı yaya kaldırımı yaya kaldırımı %scene.slidenumber%/10  karayolları trafik kanunu’nun “yayalara İlk geçiş hakkı verilmesi” başlıklı 74’üncü maddesine göre “sürücüler, görevli bir kişi veya ışıklı trafik işareti bulunmayan ancak trafik işareti veya levhalarıyla belirlenmiş ( …………………….) ile yaya veya okul geçitlerine yaklaşırken yavaşlamak, varsa buralardan geçen veya geçmek üzere bulunan yayalara durarak ilk geçiş hakkını vermek zorundadırlar”, cümlesinde boş bırakılan alana gelecek uygun terim aşağıda hangi şıkta doğru verilmiştir? sınavı tamamla sınavı tamamla sınavı tamamla önceki önceki önceki sonuç ve değerlendirme</slidetext>
+    </search>
+  </nav_data>
+  <resource_data description="" />
+  <transcript_data />
+  <glossary_data />
+</bwFrame>
